@@ -1,10 +1,5 @@
 [
   {
-    "type": "content",
-    "named": true,
-    "fields": {}
-  },
-  {
     "type": "cst",
     "named": true,
     "root": true,
@@ -13,10 +8,6 @@
       "multiple": true,
       "required": false,
       "types": [
-        {
-          "type": "error",
-          "named": true
-        },
         {
           "type": "literal",
           "named": true
@@ -30,109 +21,118 @@
           "named": true
         },
         {
-          "type": "range",
-          "named": true
-        },
-        {
-          "type": "text",
+          "type": "text_line",
           "named": true
         }
       ]
     }
   },
   {
-    "type": "error",
+    "type": "field_name",
     "named": true,
-    "fields": {},
-    "children": {
-      "multiple": false,
-      "required": false,
-      "types": [
-        {
-          "type": "text",
-          "named": true
-        }
-      ]
-    }
+    "fields": {}
   },
   {
-    "type": "field",
+    "type": "kind",
     "named": true,
     "fields": {}
   },
   {
     "type": "literal",
     "named": true,
-    "fields": {},
-    "children": {
-      "multiple": false,
-      "required": true,
-      "types": [
-        {
-          "type": "content",
-          "named": true
-        }
-      ]
+    "fields": {
+      "range": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "range",
+            "named": true
+          }
+        ]
+      },
+      "text": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "string",
+            "named": true
+          }
+        ]
+      }
     }
   },
   {
     "type": "missing",
     "named": true,
-    "fields": {},
-    "children": {
-      "multiple": false,
-      "required": true,
-      "types": [
-        {
-          "type": "literal",
-          "named": true
-        }
-      ]
+    "fields": {
+      "range": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "range",
+            "named": true
+          }
+        ]
+      },
+      "text": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "string",
+            "named": true
+          }
+        ]
+      }
     }
   },
   {
     "type": "node",
     "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "field",
-          "named": true
-        },
-        {
-          "type": "kind",
-          "named": true
-        },
-        {
-          "type": "text",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "position",
-    "named": true,
     "fields": {
-      "column": {
+      "field": {
         "multiple": false,
-        "required": true,
+        "required": false,
         "types": [
           {
-            "type": "number",
+            "type": "field_name",
             "named": true
           }
         ]
       },
-      "row": {
+      "kind": {
         "multiple": false,
         "required": true,
         "types": [
           {
-            "type": "number",
+            "type": "error",
+            "named": true
+          },
+          {
+            "type": "kind",
+            "named": true
+          }
+        ]
+      },
+      "range": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "range",
+            "named": true
+          }
+        ]
+      },
+      "text": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "text",
             "named": true
           }
         ]
@@ -166,18 +166,59 @@
     }
   },
   {
+    "type": "string",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "escape",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
     "type": "text",
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
-      "required": true,
+      "multiple": true,
+      "required": false,
       "types": [
         {
-          "type": "content",
+          "type": "escape",
           "named": true
         }
       ]
+    }
+  },
+  {
+    "type": "text_line",
+    "named": true,
+    "fields": {
+      "range": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "range",
+            "named": true
+          }
+        ]
+      },
+      "text": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "text",
+            "named": true
+          }
+        ]
+      }
     }
   },
   {
@@ -193,10 +234,6 @@
     "named": false
   },
   {
-    "type": "ERROR",
-    "named": false
-  },
-  {
     "type": "MISSING",
     "named": false
   },
@@ -205,11 +242,15 @@
     "named": false
   },
   {
-    "type": "kind",
+    "type": "error",
     "named": true
   },
   {
-    "type": "number",
+    "type": "escape",
+    "named": true
+  },
+  {
+    "type": "position",
     "named": true
   },
   {

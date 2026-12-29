@@ -33,274 +33,159 @@ CST without errors
 ---
 
 (cst
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
   (node
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
   (node
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
   (node
-    (field)
-    (kind)
-    (text
-      (content)))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind)
+    text: (text))
   (node
-    (field)
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind))
   (node
-    (field)
-    (kind)
-    (text
-      (content)))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind)
+    text: (text))
   (node
-    (field)
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind))
   (literal
-    (content))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
   (node
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
   (node
-    (field)
-    (kind)
-    (text
-      (content)))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind)
+    text: (text))
   (node
-    (field)
-    (kind)
-    (text
-      (content)))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind)
+    text: (text))
   (literal
-    (content))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
   (node
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
   (node
-    (field)
-    (kind)
-    (text
-      (content)))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind)
+    text: (text))
   (node
-    (field)
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind))
   (literal
-    (content))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
   (node
-    (field)
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind))
   (node
-    (field)
-    (kind)
-    (text
-      (content)))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind)
+    text: (text))
   (literal
-    (content))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
   (literal
-    (content))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
   (literal
-    (content))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
   (node
-    (field)
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind))
   (literal
-    (content))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
   (node
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
   (literal
-    (content))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
   (node
-    (kind)
-    (text
-      (content)))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind)
+    text: (text))
   (literal
-    (content))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
   (literal
-    (content)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string)))
 
 =====================
 CST with missing node
@@ -331,218 +216,127 @@ CST with missing node
 ---
 
 (cst
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
   (node
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
   (node
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
   (node
-    (field)
-    (kind)
-    (text
-      (content)))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind)
+    text: (text))
   (node
-    (field)
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind))
   (node
-    (field)
-    (kind)
-    (text
-      (content)))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind)
+    text: (text))
   (node
-    (field)
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind))
   (literal
-    (content))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
   (node
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
   (node
-    (field)
-    (kind)
-    (text
-      (content)))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind)
+    text: (text))
   (node
-    (field)
-    (kind)
-    (text
-      (content)))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind)
+    text: (text))
   (literal
-    (content))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
   (node
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
   (node
-    (field)
-    (kind)
-    (text
-      (content)))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind)
+    text: (text))
   (node
-    (field)
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind))
   (literal
-    (content))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
   (node
-    (field)
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind))
   (node
-    (field)
-    (kind)
-    (text
-      (content)))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind)
+    text: (text))
   (literal
-    (content))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
   (literal
-    (content))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
   (literal
-    (content))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
   (missing
-    (literal
-      (content))))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string)))
 
 ===================
 CST with error node
@@ -561,94 +355,448 @@ CST with error node
 ---
 
 (cst
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
   (node
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
-  (error)
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
   (node
-    (field)
-    (kind)
-    (text
-      (content)))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (error))
   (node
-    (kind)
-    (text
-      (content)))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind)
+    text: (text))
+  (node
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind)
+    text: (text))
   (literal
-    (content))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
   (node
-    (kind))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
   (node
-    (field)
-    (kind)
-    (text
-      (content)))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind)
+    text: (text))
   (node
-    (field)
-    (kind)
-    (text
-      (content)))
-  (range
-    start: (position
-      row: (number)
-      column: (number))
-    end: (position
-      row: (number)
-      column: (number)))
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind)
+    text: (text))
   (literal
-    (content)))
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string)))
+
+========================
+CST with multi-line text
+========================
+
+0:0  - 2:4    chunk
+0:4  - 2:4      value: string
+0:4  - 0:6        "[["
+0:6  - 2:2        content: string_content
+0:6  - 0:8          `a\n`
+1:0  - 1:3          `bb\n`
+2:0  - 2:2          `\tc`
+2:2  - 2:4        "]]"
+
+---
+
+(cst
+  (node
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
+  (node
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind))
+  (literal
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
+  (node
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind))
+  (text_line
+    range: (range
+      start: (position)
+      end: (position))
+    text: (text
+      (escape)))
+  (text_line
+    range: (range
+      start: (position)
+      end: (position))
+    text: (text
+      (escape)))
+  (text_line
+    range: (range
+      start: (position)
+      end: (position))
+    text: (text
+      (escape)))
+  (literal
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string)))
+
+=======
+Escapes
+=======
+
+0:0 - 1:0   source
+0:0 - 0:9     string `\n\r\t\0\\\v\f\`\"`
+0:0 - 0:1     "\\"
+0:0 - 0:1     "\""
+
+---
+
+(cst
+  (node
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
+  (node
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind)
+    text: (text
+      (escape)
+      (escape)
+      (escape)
+      (escape)
+      (escape)
+      (escape)
+      (escape)
+      (escape)
+      (escape)))
+  (literal
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string
+      (escape)))
+  (literal
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string
+      (escape))))
+
+==================
+CST without ranges
+==================
+
+•translation_unit
+  •declaration
+     type: primitive_type `char`
+     declarator: init_declarator
+       declarator: pointer_declarator
+         "*"
+         declarator: identifier `a`
+      "="
+      value: string_literal
+        "\""
+        string_content `b`
+        escape_sequence `\\n`
+        "\""
+    MISSING: ";"
+
+---
+
+(cst
+  (node
+    kind: (kind))
+  (node
+    kind: (kind))
+  (node
+    field: (field_name)
+    kind: (kind)
+    text: (text))
+  (node
+    field: (field_name)
+    kind: (kind))
+  (node
+    field: (field_name)
+    kind: (kind))
+  (literal
+    text: (string))
+  (node
+    field: (field_name)
+    kind: (kind)
+    text: (text))
+  (literal
+    text: (string))
+  (node
+    field: (field_name)
+    kind: (kind))
+  (literal
+    text: (string
+      (escape)))
+  (node
+    kind: (kind)
+    text: (text))
+  (node
+    kind: (kind)
+    text: (text
+      (escape)))
+  (literal
+    text: (string
+      (escape)))
+  (missing
+    text: (string)))
+
+==============================
+Multi-line text without ranges
+==============================
+
+chunk
+  assignment_statement
+    variable_list
+      name: identifier `x`
+    "="
+    expression_list
+      value: string
+        "[["
+        content: string_content
+          `a\n`
+          `b`
+        "]]"
+
+---
+
+(cst
+  (node
+    kind: (kind))
+  (node
+    kind: (kind))
+  (node
+    kind: (kind))
+  (node
+    field: (field_name)
+    kind: (kind)
+    text: (text))
+  (literal
+    text: (string))
+  (node
+    kind: (kind))
+  (node
+    field: (field_name)
+    kind: (kind))
+  (literal
+    text: (string))
+  (node
+    field: (field_name)
+    kind: (kind))
+  (text_line
+    text: (text
+      (escape)))
+  (text_line
+    text: (text))
+  (literal
+    text: (string)))
+
+====================
+Error node with text
+====================
+
+0:0 - 0:5   •ERROR `a b`
+
+---
+
+(cst
+  (node
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (error)
+    text: (text)))
+
+==================================
+Missing nodes with unescaped kinds
+==================================
+
+0:0 - 1:0   •source
+0:0 - 0:0     MISSING: """
+0:0 - 0:0     MISSING: """""
+0:0 - 0:0     MISSING: "u8""
+0:0 - 0:0     MISSING: "`"
+0:0 - 0:0     MISSING: "\"
+0:0 - 0:0     MISSING: ""
+0:0 - 0:0     MISSING: "
+"
+0:0 - 0:1     identifier `a`
+
+---
+
+(cst
+  (node
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
+  (missing
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
+  (missing
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
+  (missing
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
+  (missing
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
+  (missing
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
+  (missing
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
+  (missing
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string))
+  (node
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind)
+    text: (text)))
+
+=============
+Unusual names
+=============
+
+0:0 - 0:5   source.file
+0:0 - 0:5     $setup_timing_check
+0:0 - 0:5     field-name: kind-name
+0:0 - 0:0     ""
+
+---
+
+(cst
+  (node
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
+  (node
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
+  (node
+    range: (range
+      start: (position)
+      end: (position))
+    field: (field_name)
+    kind: (kind))
+  (literal
+    range: (range
+      start: (position)
+      end: (position))
+    text: (string)))
+
+===========
+Blank lines
+===========
+
+
+0:0 - 0:5   source
+
+0:0 - 0:5     identifier `a`
+
+
+---
+
+(cst
+  (node
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
+  (node
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind)
+    text: (text)))
+
+==============
+Malformed line
+==============
+
+0:0 - 2:0   source
+some junk here
+0:0 - 0:5     identifier `a`
+1:0 - 1:5     identifier `b`
+
+---
+
+(cst
+  (node
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind))
+  (node
+    kind: (kind))
+  (ERROR)
+  (node
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind)
+    text: (text))
+  (node
+    range: (range
+      start: (position)
+      end: (position))
+    kind: (kind)
+    text: (text)))

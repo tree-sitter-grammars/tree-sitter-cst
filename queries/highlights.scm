@@ -1,7 +1,6 @@
-[
-  ":"
-  "-"
-] @operator
+"-" @operator
+
+":" @punctuation.delimiter
 
 [
   "`"
@@ -10,21 +9,18 @@
 
 "•" @punctuation.special
 
-[
-  "ERROR"
-  "MISSING"
-] @keyword
+"MISSING" @keyword
 
-(number) @number
+(error) @keyword
+
+(position) @number
 
 (kind) @type
 
-name: _ @attribute
+(field_name) @attribute
 
-(literal
-  (content) @string.special.symbol)
+(string) @string.special.symbol
 
-(text
-  (content) @string)
+(text) @string
 
-escape: _ @string.escape
+(escape) @string.escape
