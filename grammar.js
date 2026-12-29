@@ -7,6 +7,15 @@
 /// <reference types="tree-sitter-cli/dsl" />
 // @ts-check
 
+/**
+ * A line of the output, with an optional range and indentation.
+ *
+ * @param {GrammarSymbols<string>} $
+ * @param {RuleOrLiteral} rule
+ */
+const line = ($, rule) => seq(optional($._prefix), rule);
+
+// The format is defined by `render_cst` in the tree-sitter CLI.
 export default grammar({
   name: "cst",
 
@@ -15,95 +24,84 @@ export default grammar({
   rules: {
     cst: $ => seq(
       optional($._eol),
-      repeat($._line),
-      optional($._eol)
+      optional(seq(
+        $._line,
+        repeat(seq($._eol, $._line)),
+        optional($._eol)
+      ))
     ),
 
-    _line: $ => seq(
-      optional($.range),
-      repeat1($._space),
-      choice(
-        $.node,
-        $.text,
-        $.literal,
-        $.error,
-        $.missing
-      ),
-      $._eol
+    _line: $ => choice(
+      $.node,
+      $.literal,
+      $.missing,
+      $.text_line
+    ),
+
+    // Named node
+    node: $ => line($, seq(
+      optional(seq(field("field", $.field_name), ":", $._space)),
+      optional("\u2022"),
+      field("kind", choice($.kind, alias("ERROR", $.error))),
+      optional(seq($._space, field("text", $.text)))
+    )),
+
+    // Anonymous node
+    literal: $ => line($, field("text", $.string)),
+
+    // Missing anonymous node
+    missing: $ => line($, seq(
+      "MISSING",
+      ":",
+      $._space,
+      field("text", alias($._raw_string, $.string))
+    )),
+
+    // Line of a multi-line node text
+    text_line: $ => line($, field("text", $.text)),
+
+    _prefix: $ => choice(
+      $._space,
+      seq(optional($._space), field("range", $.range), $._space)
     ),
 
     range: $ => seq(
       field("start", $.position),
-      repeat1($._space),
+      $._space,
       "-",
       $._space,
       field("end", $.position)
     ),
 
-    position: $ => seq(
-      field("row", $.number),
-      ":",
-      field("column", $.number)
-    ),
+    position: _ => /\d+:\d+/,
 
-    node: $ => seq(
-      optional($.field),
-      optional($._mark),
-      alias($._identifier, $.kind),
-      choice(
-        optional($._space),
-        seq($._space, $.text)
-      )
-    ),
+    field_name: $ => $._identifier,
 
-    text: $ => seq(
-      "`",
-      $.content,
-      "`"
-    ),
+    kind: $ => $._identifier,
 
-    literal: $ => seq(
+    text: $ => seq("`", repeat(choice($._chars, $.escape)), "`"),
+
+    string: $ => seq("\"", repeat(choice($._chars, $.escape)), "\""),
+
+    // The CLI does not escape the kind of missing nodes,
+    // so only a quote at the end of the line is a delimiter.
+    _raw_string: $ => seq(
       "\"",
-      $.content,
+      optional(choice(
+        repeat1(choice($._chars, "\"", "`", /\\/)),
+        $._eol
+      )),
       "\""
     ),
 
-    error: $ => seq(
-      $._mark,
-      "ERROR",
-      choice(
-        optional($._space),
-        seq($._space, $.text)
-      )
-    ),
+    escape: _ => /\\[nrt0\\vf`"]/,
 
-    missing: $ => seq(
-      "MISSING",
-      token.immediate(":"),
-      $._space,
-      $.literal
-    ),
+    _identifier: _ => /[A-Za-z_$-][\w$.-]*/,
 
-    field: $ => seq(
-      field("name", $._identifier),
-      token.immediate(":"),
-      $._space
-    ),
+    _chars: _ => /[^\\`"\r\n]+/,
 
-    content: $ => repeat1(
-      choice(/[^\r\n]/, field("escape", $._escape))
-    ),
+    _space: _ => / +/,
 
-    _identifier: _ => /[\w-][\w.-]*/,
-
-    _escape: _ => /\\[nrt0\\vf`"]/,
-
-    number: _ => /\d+/,
-
-    _mark: _ => "\u2022",
-
-    _space: _ => / /,
-
-    _eol: _ => /[\r\n]|\r\n/
+    _eol: _ => / *[\r\n]+/
   }
 });
