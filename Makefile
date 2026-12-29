@@ -1,6 +1,7 @@
 LANGUAGE_NAME := tree-sitter-cst
 HOMEPAGE_URL := https://github.com/tree-sitter-grammars/tree-sitter-cst
 VERSION := 0.1.0
+DESCRIPTION := CST grammar for tree-sitter
 
 # repository
 SRC_DIR := src
